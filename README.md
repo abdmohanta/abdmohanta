@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Debasish Mohanta — Java Backend Developer" width="100%" />
+<img src="assets/banner-v2.svg" alt="Debasish Mohanta — Senior Java Backend Developer" width="100%" />
 
 <br/>
 
@@ -62,16 +62,19 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 
 ## GitHub Stats
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdmohanta&theme=tokyonight" alt="GitHub profile details" height="170" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight" alt="Top languages" height="170" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=abdmohanta&theme=tokyonight&hide_border=true&background=000000" alt="GitHub streak" />
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdmohanta&theme=tokyonight" alt="GitHub profile details" width="100%" />
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight" alt="Top languages" width="100%" />
+    </td>
+    <td align="center" width="34%">
+      <img src="https://streak-stats.demolab.com/?user=abdmohanta&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
