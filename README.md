@@ -33,33 +33,23 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 
 ## Featured Work
 
-| Project | What I built |
-|---|---|
-| 🇮🇳 **Tele-MANAS** — Ideabytes | Backend services for India's national tele-mental-health platform |
-| 🇮🇳 **National Single Window System** — TCS | Backend services for a Government of India business-approval platform |
-| **Insurance Claim Platform** — Unitrans | Backend services for insurance claim workflows |
+<div align="center">
+<img src="assets/featured-work-glass.svg" alt="Featured work" width="100%" />
+</div>
 
 ## Experience
 
-- **Senior Software Engineer** — Ideabytes Inc · Jan 2026–Present
-- **Java Developer** — Tata Consultancy Services · Aug 2024–Sep 2025
-- **Java Developer** — Unitrans Infotech · Mar 2022–Jul 2024
+<div align="center">
+<img src="assets/experience-glass.svg" alt="Experience" width="100%" />
+</div>
 
 ## GitHub Stats
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Most committed language" width="100%" />
-    </td>
-    <td align="center" width="33%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="GitHub stats" width="100%" />
-    </td>
-    <td align="center" width="34%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Top languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Most committed language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="GitHub stats" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Top languages" width="32%" />
+</div>
 
 <div align="center">
 
