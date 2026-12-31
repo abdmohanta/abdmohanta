@@ -34,7 +34,7 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 ## Featured Work
 
 <div align="center">
-<img src="assets/featured-work-glass.svg" alt="Featured work" width="100%" />
+<img src="assets/featured-work-glass-v2.svg" alt="Featured work" width="100%" />
 </div>
 
 ## Experience
