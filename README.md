@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v4.svg" alt="Debasish Mohanta — Senior Java Backend Developer" width="100%" />
+<img src="assets/banner-v5.svg" alt="Debasish Mohanta — Senior Java Backend Developer" width="100%" />
 
 <br/>
 
@@ -8,9 +8,9 @@
 
 <br/>
 
-<a href="https://abdmohanta.github.io/"><img src="assets/button-portfolio.svg" alt="Portfolio" width="32%" /></a>
-<a href="https://www.linkedin.com/in/dmohanta/"><img src="assets/button-linkedin.svg" alt="LinkedIn" width="32%" /></a>
-<a href="mailto:mohanta.mx@gmail.com"><img src="assets/button-email.svg" alt="Email" width="32%" /></a>
+<a href="https://abdmohanta.github.io/"><img src="assets/button-portfolio-v2.svg" alt="Portfolio" width="32%" /></a>
+<a href="https://www.linkedin.com/in/dmohanta/"><img src="assets/button-linkedin-v2.svg" alt="LinkedIn" width="32%" /></a>
+<a href="mailto:mohanta.mx@gmail.com"><img src="assets/button-email-v2.svg" alt="Email" width="32%" /></a>
 
 </div>
 
@@ -27,7 +27,7 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 
 <div align="center">
 
-<img src="assets/tech-stack-glass.svg" alt="Tech stack" width="100%" />
+<img src="assets/tech-stack-glass-v2.svg" alt="Tech stack" width="100%" />
 
 </div>
 
