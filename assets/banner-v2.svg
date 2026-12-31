@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Debasish Mohanta, Senior Java Backend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.52" stop-color="#071426"/>
+      <stop offset="1" stop-color="#001f1a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.58" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#86efac"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#grid)"/>
+  <ellipse cx="180" cy="55" rx="360" ry="190" fill="url(#glowA)"/>
+  <ellipse cx="1050" cy="335" rx="390" ry="210" fill="url(#glowB)"/>
+
+  <!-- architecture lines -->
+  <g stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.6">
+    <path d="M78 292 L238 238 L392 282 L548 222" fill="none"/>
+    <path d="M690 88 L828 132 L972 82 L1118 126" fill="none"/>
+  </g>
+  <g fill="#0b1220" stroke="#7dd3fc" stroke-opacity="0.75" stroke-width="2">
+    <circle cx="78" cy="292" r="7"/><circle cx="238" cy="238" r="7"/><circle cx="392" cy="282" r="7"/><circle cx="548" cy="222" r="7"/>
+    <circle cx="690" cy="88" r="6"/><circle cx="828" cy="132" r="6"/><circle cx="972" cy="82" r="6"/><circle cx="1118" cy="126" r="6"/>
+  </g>
+
+  <!-- glass panel -->
+  <rect x="72" y="48" width="1056" height="284" rx="34" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.20"/>
+  <path d="M106 49h988" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1.4"/>
+
+  <!-- avatar monogram -->
+  <circle cx="168" cy="142" r="58" fill="#020617" fill-opacity="0.62" stroke="url(#accent)" stroke-width="3"/>
+  <text x="168" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">DM</text>
+  <circle cx="214" cy="188" r="11" fill="#22c55e" stroke="#071426" stroke-width="4"/>
+
+  <text x="258" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="4" fill="#7dd3fc">SENIOR SOFTWARE DEVELOPER</text>
+  <text x="254" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="63" font-weight="850" letter-spacing="1.5" fill="url(#name)">DEBASISH MOHANTA</text>
+  <text x="258" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="600" fill="#e2e8f0">Java Backend Developer · 4.5+ Years · Bengaluru</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">
+    <rect x="258" y="258" width="128" height="40" rx="20" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="322" y="285" text-anchor="middle">Java</text>
+    <rect x="400" y="258" width="164" height="40" rx="20" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="482" y="285" text-anchor="middle">Spring Boot</text>
+    <rect x="578" y="258" width="184" height="40" rx="20" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="670" y="285" text-anchor="middle">Microservices</text>
+    <rect x="776" y="258" width="118" height="40" rx="20" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="835" y="285" text-anchor="middle">Kafka</text>
+    <rect x="908" y="258" width="150" height="40" rx="20" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e" stroke-opacity="0.55"/>
+    <circle cx="936" cy="278" r="7" fill="#22c55e"/>
+    <text x="1000" y="285" text-anchor="middle">Open to Work</text>
+  </g>
+
+  <!-- code marks -->
+  <text x="1018" y="112" font-family="Consolas, monospace" font-size="34" font-weight="700" fill="#7dd3fc" fill-opacity="0.85">&lt;/&gt;</text>
+  <text x="96" y="326" font-family="Consolas, monospace" font-size="17" fill="#94a3b8">REST APIs · gRPC · Redis · Keycloak · AWS</text>
+</svg>
