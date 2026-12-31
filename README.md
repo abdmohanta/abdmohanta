@@ -64,8 +64,8 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abdmohanta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000000" alt="GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdmohanta&layout=compact&theme=tokyonight&hide_border=true&bg_color=000000" alt="Top languages" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdmohanta&theme=tokyonight" alt="GitHub profile details" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight" alt="Top languages" height="170" />
 
 <br/>
 
