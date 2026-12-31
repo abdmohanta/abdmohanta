@@ -8,15 +8,9 @@
 
 <br/>
 
-<a href="https://abdmohanta.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-abdmohanta.github.io-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/dmohanta/">
-  <img src="https://img.shields.io/badge/LinkedIn-Debasish%20Mohanta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:mohanta.mx@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mohanta.mx%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<a href="https://abdmohanta.github.io/"><img src="assets/button-portfolio.svg" alt="Portfolio" width="32%" /></a>
+<a href="https://www.linkedin.com/in/dmohanta/"><img src="assets/button-linkedin.svg" alt="LinkedIn" width="32%" /></a>
+<a href="mailto:mohanta.mx@gmail.com"><img src="assets/button-email.svg" alt="Email" width="32%" /></a>
 
 </div>
 
@@ -33,16 +27,7 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,postgres,mysql,mongodb,docker,aws,git,maven,gradle,postman,grafana&perline=7" alt="Tech stack icons" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak" />
-<img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white" alt="gRPC" />
-<img src="https://img.shields.io/badge/WSO2%20API%20Gateway-FF7300?style=for-the-badge&logo=wso2&logoColor=white" alt="WSO2 API Gateway" />
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
-<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="assets/tech-stack-glass.svg" alt="Tech stack" width="100%" />
 
 </div>
 
