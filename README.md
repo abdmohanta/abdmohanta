@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v8.svg" alt="Debasish Mohanta — Senior Java Backend Developer" width="100%" />
+<img src="assets/banner-v9.svg" alt="Debasish Mohanta — Senior Java Backend Developer" width="100%" />
 
 <br/>
 
