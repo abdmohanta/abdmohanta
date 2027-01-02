@@ -46,9 +46,9 @@ Java Backend Developer with **4.5 years of experience** building scalable backen
 ## GitHub Stats
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Most committed language" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="GitHub stats" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade" alt="Top languages" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade&v=20270102" alt="Most committed language" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade&v=20270102" alt="GitHub stats" width="32%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdmohanta&theme=tokyonight&bg_color=00000000&border_color=94a3b866&animation=fade&v=20270102" alt="Top languages" width="32%" />
 </div>
 
 <div align="center">
